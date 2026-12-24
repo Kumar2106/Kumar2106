@@ -1,7 +1,7 @@
 # Hi, I'm Kumar Aditya
 
 Senior Software Engineer building backend systems and the pipelines that ship them.
-AWS Certified Solutions Architect – Associate.
+AWS Certified Data Engineer and Solutions Architect – Associate.
 
 **What I work with**
 - **Backend:** Java, Spring Boot, Node.js, microservices, REST APIs, Kafka, Redis
@@ -12,10 +12,21 @@ AWS Certified Solutions Architect – Associate.
 - **DevOps:** GitHub Actions, Jenkins, Terraform
 
 ## Certifications
-- [AWS Certified Solutions Architect – Associate](https://www.credly.com/earner/earned/share/642f45ad-dbbb-4c00-98bf-c924be310cbd) (Amazon Web Services)
+**AWS**
+- [AWS Certified Data Engineer – Associate](https://www.credly.com/badges/6470043c-410b-4ef2-98c2-05446fd980b1) (Aug 2026)
+- [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/642f45ad-dbbb-4c00-98bf-c924be310cbd) (May 2025)
+
+**Courses and specializations**
+- [Ultimate AWS Certified Solutions Architect Associate SAA-C03](https://www.udemy.com/certificate/UC-679730a6-1ccc-41c3-b45f-37b049d0399c/) (Udemy)
+- [AWS Cloud Solutions Architect](https://www.coursera.org/account/accomplishments/professional-cert/9UYS8QEQJKNX) (Coursera)
+- [AWS Fundamentals](https://www.coursera.org/account/accomplishments/specialization/JWBLQXU9D4C9) (Coursera)
+- [Software Design and Architecture Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/R5T56FABH3A2) (Coursera)
+- [Software Product Management](https://www.coursera.org/account/accomplishments/specialization/ZELGDH9C4C8B) (Coursera)
+- [Blockchain Specialization](https://www.coursera.org/account/accomplishments/specialization/VL7LCFGDAM9S) (University at Buffalo)
+- [React Native](https://courses.learncodeonline.in/learn/certificate/1383604-33058) (LearnCodeOnline)
+- [React Native Design](https://courses.learncodeonline.in/learn/certificate/1383604-16452) (LearnCodeOnline)
 - Android P with Machine Learning Apps (Udemy / Google Developer Experts)
 - Dart Programming Language (Google Developer Group)
-- React Native Design & Architecture (Udemy)
 - NDG Linux Unhatched (Cisco Networking Academy)
 
 ## Things I've built
