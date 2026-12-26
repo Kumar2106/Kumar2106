@@ -37,8 +37,6 @@ AWS Certified Data Engineer and Solutions Architect – Associate.
   Kotlin, Jetpack Compose, Swift.
 
 **Web**
-- **[Desi Tongue](https://desitongue.weinventify.com):** helps Indian families abroad teach their
-  children their native languages. Angular, Java on AWS Lambda, AWS CDK.
 - **[MithilaVirasat](https://rangmaati-sangrah.weinventify.com):** a storefront for Bihar folk art
   and handicrafts. React, TypeScript, AWS serverless.
 - **[Portfolio](https://aditya.weinventify.com)** ([code](https://github.com/Kumar2106/Portfolio)):
