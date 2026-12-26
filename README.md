@@ -37,8 +37,9 @@ AWS Certified Data Engineer and Solutions Architect – Associate.
   Kotlin, Jetpack Compose, Swift.
 
 **Web**
-- **[MithilaVirasat](https://rangmaati-sangrah.weinventify.com):** a storefront for Bihar folk art
-  and handicrafts. React, TypeScript, AWS serverless.
+- **[Rangmaati Sangrah](https://rangmaati-sangrah.weinventify.com):** a demo storefront for folk
+  paintings and GI-tagged handicrafts from Bihar, with a sample catalogue. React, TypeScript,
+  AWS serverless.
 - **[Portfolio](https://aditya.weinventify.com)** ([code](https://github.com/Kumar2106/Portfolio)):
   Angular on AWS with a serverless contact API.
 
